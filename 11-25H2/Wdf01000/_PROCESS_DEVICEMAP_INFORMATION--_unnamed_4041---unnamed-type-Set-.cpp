@@ -1,4 +1,0 @@
-struct _PROCESS_DEVICEMAP_INFORMATION::_unnamed_4041::<unnamed-type-Set>// Size=0x8 (Id=4041)
-{
-    void * DirectoryHandle;// Offset=0x0 Size=0x8
-};

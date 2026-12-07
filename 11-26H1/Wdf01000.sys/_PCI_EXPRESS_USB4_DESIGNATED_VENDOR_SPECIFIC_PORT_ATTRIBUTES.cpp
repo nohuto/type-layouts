@@ -1,0 +1,10 @@
+union _PCI_EXPRESS_USB4_DESIGNATED_VENDOR_SPECIFIC_PORT_ATTRIBUTES// Size=0x8
+{
+    union // Size=0x8
+    {
+        struct _PCI_EXPRESS_USB4_DESIGNATED_VENDOR_SPECIFIC_PORT_ATTRIBUTES::_unnamed_3983::<unnamed-type-type0> type0;// Offset=0x0 Size=0x8
+        struct _PCI_EXPRESS_USB4_DESIGNATED_VENDOR_SPECIFIC_PORT_ATTRIBUTES::_unnamed_3982::<unnamed-type-type1> type1;// Offset=0x0 Size=0x8
+        struct _PCI_EXPRESS_USB4_DESIGNATED_VENDOR_SPECIFIC_PORT_ATTRIBUTES::_unnamed_3981::<unnamed-type-type2> type2;// Offset=0x0 Size=0x4
+        unsigned long AsULONG;// Offset=0x0 Size=0x4
+    };
+};

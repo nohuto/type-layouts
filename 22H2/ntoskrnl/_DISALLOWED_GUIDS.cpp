@@ -1,5 +1,0 @@
-struct _DISALLOWED_GUIDS// Size=0x10 (Id=1330)
-{
-    unsigned short Count;// Offset=0x0 Size=0x2
-    struct _GUID * Guids;// Offset=0x8 Size=0x8
-};

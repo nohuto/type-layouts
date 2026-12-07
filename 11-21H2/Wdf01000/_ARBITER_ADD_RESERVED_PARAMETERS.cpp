@@ -1,4 +1,0 @@
-struct _ARBITER_ADD_RESERVED_PARAMETERS// Size=0x8 (Id=1004)
-{
-    struct _DEVICE_OBJECT * ReserveDevice;// Offset=0x0 Size=0x8
-};

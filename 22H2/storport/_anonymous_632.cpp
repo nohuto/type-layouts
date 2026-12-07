@@ -1,4 +1,0 @@
-struct _anonymous_632// Size=0xc (Id=632)
-{
-    unsigned long Data[3];// Offset=0x0 Size=0xc
-};

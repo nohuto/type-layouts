@@ -1,4 +1,0 @@
-struct NDIS_PD_EXT_CLIENT_CONTEXT__// Size=0x4 (Id=1674)
-{
-    int unused;// Offset=0x0 Size=0x4
-};

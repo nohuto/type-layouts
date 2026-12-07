@@ -1,4 +1,0 @@
-struct _WDF_USB_REQUEST_COMPLETION_PARAMS::<unnamed-type-Parameters>::<unnamed-type-PipeUrb>// Size=0x8 (Id=675)
-{
-    struct WDFMEMORY__ * Buffer;// Offset=0x0 Size=0x8
-};

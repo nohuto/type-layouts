@@ -1,0 +1,12 @@
+struct _KGDTENTRY64::_unnamed_340// Size=0x10
+{
+    unsigned short LimitLow;// Offset=0x0 Size=0x2
+    unsigned short BaseLow;// Offset=0x2 Size=0x2
+    union // Size=0x4
+    {
+        struct _KGDTENTRY64::_unnamed_342::_unnamed_342::<unnamed-type-Bytes> Bytes;// Offset=0x4 Size=0x4
+        struct _KGDTENTRY64::_unnamed_343::_unnamed_343::<unnamed-type-Bits> Bits;// Offset=0x4 Size=0x4
+    };
+    unsigned long BaseUpper;// Offset=0x8 Size=0x4
+    unsigned long MustBeZero;// Offset=0xc Size=0x4
+};

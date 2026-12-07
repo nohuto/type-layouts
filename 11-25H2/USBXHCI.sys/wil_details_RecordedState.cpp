@@ -1,0 +1,15 @@
+union wil_details_RecordedState// Size=0x4
+{
+    unsigned int exchange;// Offset=0x0 Size=0x4
+    struct // Size=0x4
+    {
+        unsigned int recordedDeviceUsage:1;// Offset=0x0 Size=0x4 BitOffset=0x0 BitSize=0x1
+        unsigned int recordedDevicePotential:1;// Offset=0x0 Size=0x4 BitOffset=0x1 BitSize=0x1
+        unsigned int recordedDeviceOpportunity:1;// Offset=0x0 Size=0x4 BitOffset=0x2 BitSize=0x1
+        unsigned int recordedDevicePotentialOpportunity:1;// Offset=0x0 Size=0x4 BitOffset=0x3 BitSize=0x1
+        unsigned int recordedVariantDeviceUsage:1;// Offset=0x0 Size=0x4 BitOffset=0x4 BitSize=0x1
+        unsigned int recordedVariant:6;// Offset=0x0 Size=0x4 BitOffset=0x5 BitSize=0x6
+        unsigned int recordedProcessUsage:1;// Offset=0x0 Size=0x4 BitOffset=0xb BitSize=0x1
+        unsigned int unused:20;// Offset=0x0 Size=0x4 BitOffset=0xc BitSize=0x14
+    };
+};

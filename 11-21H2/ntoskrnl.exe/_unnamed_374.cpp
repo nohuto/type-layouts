@@ -1,0 +1,4 @@
+struct _unnamed_374// Size=0x8
+{
+    unsigned long long PmemErrInfo;// Offset=0x0 Size=0x8
+};

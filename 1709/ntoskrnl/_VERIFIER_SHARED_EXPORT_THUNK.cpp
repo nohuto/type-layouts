@@ -1,3 +1,0 @@
-struct _VERIFIER_SHARED_EXPORT_THUNK// Size=0x0 (Id=1455)
-{
-};

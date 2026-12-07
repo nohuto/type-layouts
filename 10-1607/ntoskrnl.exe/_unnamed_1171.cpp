@@ -1,0 +1,15 @@
+struct _unnamed_1170// Size=0x8
+{
+    struct // Size=0x8
+    {
+        unsigned long long Head:24;// Offset=0x0 Size=0x8 BitOffset=0x0 BitSize=0x18
+        unsigned long long Tail:24;// Offset=0x0 Size=0x8 BitOffset=0x18 BitSize=0x18
+        unsigned long long ActiveThreadCount:16;// Offset=0x0 Size=0x8 BitOffset=0x30 BitSize=0x10
+    };
+};
+
+union _unnamed_1171// Size=0x8
+{
+    struct _unnamed_1170 s1;// Offset=0x0 Size=0x8
+    long long Value;// Offset=0x0 Size=0x8
+};

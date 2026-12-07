@@ -1,4 +1,0 @@
-struct WDFDMATRANSACTION__// Size=0x4 (Id=306)
-{
-    int unused;// Offset=0x0 Size=0x4
-};

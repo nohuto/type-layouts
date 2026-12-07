@@ -1,4 +1,0 @@
-struct WDFUSBPIPE__// Size=0x4 (Id=383)
-{
-    int unused;// Offset=0x0 Size=0x4
-};

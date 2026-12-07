@@ -1,0 +1,10 @@
+union _anonymous_894// Size=0x4
+{
+    unsigned long UserData;// Offset=0x0 Size=0x4
+    unsigned long Next;// Offset=0x0 Size=0x4
+};
+
+struct _anonymous_895// Size=0x4
+{
+    union _anonymous_894 u;// Offset=0x0 Size=0x4
+};

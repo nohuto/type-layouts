@@ -1,3 +1,0 @@
-struct _WDF_COMPANION_EVENT_CALLBACKS_V1_25// Size=0x0 (Id=3486)
-{
-};

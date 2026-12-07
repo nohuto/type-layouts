@@ -1,0 +1,5 @@
+union _GENERAL_LOOKASIDE::_anonymous_1765// Size=0x4
+{
+    unsigned long AllocateMisses;// Offset=0x0 Size=0x4
+    unsigned long AllocateHits;// Offset=0x0 Size=0x4
+};

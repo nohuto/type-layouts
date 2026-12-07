@@ -1,4 +1,0 @@
-enum _NT_IORING_SQ_FLAGS
-{
-    NT_IORING_SQ_FLAG_NONE=0
-};

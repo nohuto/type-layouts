@@ -1,0 +1,9 @@
+struct _KPRCB::_unnamed_1597::_unnamed_1597// Size=0x4
+{
+    struct // Size=0x4
+    {
+        unsigned long BamQosLevel:2;// Offset=0x0 Size=0x4 BitOffset=0x0 BitSize=0x2
+        unsigned long PendingQosUpdate:2;// Offset=0x0 Size=0x4 BitOffset=0x2 BitSize=0x2
+        unsigned long BamFlagsReserved:28;// Offset=0x0 Size=0x4 BitOffset=0x4 BitSize=0x1c
+    };
+};

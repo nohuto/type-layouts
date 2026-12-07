@@ -1,3 +1,0 @@
-struct _WDF_DEVICE_INTERFACE_PROPERTY_DATA_V1_19// Size=0x0 (Id=4394)
-{
-};
